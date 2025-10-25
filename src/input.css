@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+
+.main{
+    @apply  bg-gray-100 min-h-screen h-full max-h-full flex items-center justify-center p-4 flex-row grid grid-cols-8 grid-rows-8 gap-4;
+}
+
+.title{
+    @apply  text-xl font-bold mb-6 col-span-8 row-span-1 text-center;
+}
+
+.sec1{
+    @apply  bg-white p-6 rounded-lg shadow-lg w-full max-w-4xl h-9/10 col-span-4 row-span-7 grid grid-cols-2 gap-4 flex items-center justify-center p-4 flex-row;
+}
+
+.sec2{
+    @apply  bg-white p-6 rounded-lg shadow-lg w-full max-w-4xl h-9/10 col-span-4 row-span-7;
+}
+
+.sec1-title{
+    @apply col-span-2
+}
+
+.products{
+    @apply col-span-1 row-span-1 
+}
+
+
+
+
+
+
