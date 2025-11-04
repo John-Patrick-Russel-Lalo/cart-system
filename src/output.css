@@ -195,7 +195,7 @@
 }
 .sec1 {
   grid-column: span 4 / span 4;
-  grid-row: span 7 / span 7;
+  grid-row: span 5 / span 5;
   display: flex;
   display: grid;
   height: calc(9/10 * 100%);
@@ -206,6 +206,7 @@
   align-items: center;
   justify-content: center;
   gap: calc(var(--spacing) * 4);
+  overflow-y: auto;
   border-radius: var(--radius-lg);
   background-color: var(--color-white);
   padding: calc(var(--spacing) * 4);
@@ -215,22 +216,33 @@
 }
 .sec2 {
   grid-column: span 4 / span 4;
-  grid-row: span 7 / span 7;
+  grid-row: span 5 / span 5;
+  display: flex;
+  display: grid;
   height: calc(9/10 * 100%);
   width: 100%;
   max-width: var(--container-4xl);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing) * 4);
+  overflow-y: auto;
   border-radius: var(--radius-lg);
   background-color: var(--color-white);
+  padding: calc(var(--spacing) * 4);
   padding: calc(var(--spacing) * 6);
   --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
   box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
 }
-.sec1-title {
+.sec-title {
   grid-column: span 2 / span 2;
+  text-align: center;
 }
 .products {
   grid-column: span 1 / span 1;
   grid-row: span 1 / span 1;
+  background-color: var(--color-gray-100);
 }
 @property --tw-font-weight {
   syntax: "*";

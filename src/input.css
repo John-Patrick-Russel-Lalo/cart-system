@@ -10,19 +10,19 @@
 }
 
 .sec1{
-    @apply  bg-white p-6 rounded-lg shadow-lg w-full max-w-4xl h-9/10 col-span-4 row-span-7 grid grid-cols-2 gap-4 flex items-center justify-center p-4 flex-row;
+    @apply  bg-white p-6 rounded-lg shadow-lg w-full max-w-4xl h-9/10 col-span-4 row-span-5 grid grid-cols-2 gap-4 flex items-center justify-center p-4 flex-row overflow-y-auto;
 }
 
 .sec2{
-    @apply  bg-white p-6 rounded-lg shadow-lg w-full max-w-4xl h-9/10 col-span-4 row-span-7;
+    @apply  bg-white p-6 rounded-lg shadow-lg w-full max-w-4xl h-9/10 col-span-4 row-span-5 grid grid-cols-2 gap-4 flex items-center justify-center p-4 flex-row overflow-y-auto;
 }
 
-.sec1-title{
-    @apply col-span-2
+.sec-title{
+    @apply col-span-2 text-center
 }
 
 .products{
-    @apply col-span-1 row-span-1 
+    @apply col-span-1 row-span-1 bg-gray-100
 }
 
 
