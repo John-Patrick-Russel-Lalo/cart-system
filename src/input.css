@@ -1,32 +1,80 @@
 @import "tailwindcss";
 
+/* BASE STYLES */
+@layer base {
+  body {
+    @apply bg-[#08090c] p-8;
+  }
 
-.main{
-    @apply  bg-gray-100 min-h-screen h-full max-h-full flex items-center justify-center p-4 flex-row grid grid-cols-8 grid-rows-8 gap-4;
+  .main {
+    @apply max-w-[1200px] m-auto;
+  }
+
+  .title {
+    @apply text-center text-4xl font-bold mb-10 text-[#ebf1f3];
+  }
+
+  .sec-title {
+    @apply text-2xl font-bold mb-5 text-[#f2f7f9];
+  }
 }
 
-.title{
-    @apply  text-xl font-bold mb-6 col-span-8 row-span-1 text-center;
+/* COMPONENTS */
+@layer components {
+
+  /* Sections */
+  .sec1,
+  .sec2 {
+    @apply bg-black p-6 rounded-xl shadow-md mb-10 m-20;
+  }
+
+  /* Product grid */
+  .sec1 {
+    @apply grid gap-5;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+
+  /* Product cards */
+  .products {
+    @apply bg-[#fafafa] p-5 rounded-xl mb-5 border border-[#eee] transition cursor-pointer;
+  }
+
+  .products:hover {
+    @apply -translate-y-[3px] shadow-lg bg-white;
+  }
+
+  .products h1 {
+    @apply text-lg font-semibold mb-1 text-[#2d3436];
+  }
+
+  .products p {
+    @apply text-sm text-[#636e72] mb-2;
+  }
+
+  .products h2 {
+    @apply text-xl text-[#161819] font-bold mb-3;
+  }
+
+  /* Add button */
+  .add-btn {
+    @apply bg-[#090a0a] text-white w-full py-2 rounded-lg hover:bg-gray-600 transition;
+  }
+
+  /* Cart Remove button */
+  .remove-btn {
+    @apply text-red-500 text-sm hover:underline;
+  }
+
+  /* Total box */
+  .cart-total-box {
+    @apply mt-6 flex justify-between items-center p-4 bg-white rounded-xl border;
+  }
+
+  .cart-total-box h2 {
+    @apply text-xl font-bold;
+  }
+
+  .cart-total-box p {
+    @apply text-xl font-bold text-[#11161a];
+  }
 }
-
-.sec1{
-    @apply  bg-white p-6 rounded-lg shadow-lg w-full max-w-4xl h-9/10 col-span-4 row-span-5 grid grid-cols-2 gap-4 flex items-center justify-center p-4 flex-row overflow-y-auto;
-}
-
-.sec2{
-    @apply  bg-white p-6 rounded-lg shadow-lg w-full max-w-4xl h-9/10 col-span-4 row-span-5 grid grid-cols-2 gap-4 flex items-center justify-center p-4 flex-row overflow-y-auto;
-}
-
-.sec-title{
-    @apply col-span-2 text-center
-}
-
-.products{
-    @apply col-span-1 row-span-1 bg-gray-100
-}
-
-
-
-
-
-
